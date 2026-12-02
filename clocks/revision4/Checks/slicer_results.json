@@ -1,0 +1,326 @@
+[
+  {
+    "file": "Clock_1_bumper",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 5m 24s"
+    ],
+    "gcode_bytes": 217379
+  },
+  {
+    "file": "Clock_1_cap",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 14m 36s"
+    ],
+    "gcode_bytes": 701580
+  },
+  {
+    "file": "Clock_1_face",
+    "bed_mm": 350,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 22h 36m 37s"
+    ],
+    "gcode_bytes": 6293657
+  },
+  {
+    "file": "Clock_1_hand_long",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 14m 24s"
+    ],
+    "gcode_bytes": 347611
+  },
+  {
+    "file": "Clock_1_hand_short",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 8m 0s"
+    ],
+    "gcode_bytes": 278925
+  },
+  {
+    "file": "Clock_1_joiner",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 15m 46s"
+    ],
+    "gcode_bytes": 114263
+  },
+  {
+    "file": "Clock_1_segment0",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 5h 49m 27s"
+    ],
+    "gcode_bytes": 2129457
+  },
+  {
+    "file": "Clock_1_segment1",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 5h 40m 32s"
+    ],
+    "gcode_bytes": 1624206
+  },
+  {
+    "file": "Clock_1_segment2",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 5h 35m 29s"
+    ],
+    "gcode_bytes": 1488344
+  },
+  {
+    "file": "Clock_1_segment3",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 5h 36m 1s"
+    ],
+    "gcode_bytes": 1437699
+  },
+  {
+    "file": "Clock_1_shim",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 32s"
+    ],
+    "gcode_bytes": 38600
+  },
+  {
+    "file": "Clock_1_spacer",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 1m 36s"
+    ],
+    "gcode_bytes": 79213
+  },
+  {
+    "file": "Clock_2_bumper",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 5m 24s"
+    ],
+    "gcode_bytes": 217379
+  },
+  {
+    "file": "Clock_2_cap",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 14m 36s"
+    ],
+    "gcode_bytes": 701580
+  },
+  {
+    "file": "Clock_2_center_medallion",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 58m 26s"
+    ],
+    "gcode_bytes": 946459
+  },
+  {
+    "file": "Clock_2_face",
+    "bed_mm": 350,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 1d 3h 7m 30s"
+    ],
+    "gcode_bytes": 9452179
+  },
+  {
+    "file": "Clock_2_hand_long",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 11m 35s"
+    ],
+    "gcode_bytes": 633347
+  },
+  {
+    "file": "Clock_2_hand_short",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 10m 59s"
+    ],
+    "gcode_bytes": 353360
+  },
+  {
+    "file": "Clock_2_hanger",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 19m 30s"
+    ],
+    "gcode_bytes": 349987
+  },
+  {
+    "file": "Clock_2_inset",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 9h 0m 4s"
+    ],
+    "gcode_bytes": 9272765
+  },
+  {
+    "file": "Clock_2_joiner",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 15m 46s"
+    ],
+    "gcode_bytes": 114263
+  },
+  {
+    "file": "Clock_2_segment0",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 6h 56m 11s"
+    ],
+    "gcode_bytes": 2549487
+  },
+  {
+    "file": "Clock_2_segment1",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 6h 56m 2s"
+    ],
+    "gcode_bytes": 2508361
+  },
+  {
+    "file": "Clock_2_segment2",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 6h 55m 0s"
+    ],
+    "gcode_bytes": 2501726
+  },
+  {
+    "file": "Clock_2_segment3",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 6h 56m 51s"
+    ],
+    "gcode_bytes": 2654308
+  },
+  {
+    "file": "Clock_2_shim",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 32s"
+    ],
+    "gcode_bytes": 38600
+  },
+  {
+    "file": "Clock_2_spacer",
+    "bed_mm": 220,
+    "ok": true,
+    "exit_code": 0,
+    "warnings": [],
+    "estimates": [
+      "total filament used [g] = 0.00",
+      "estimated printing time (normal mode) = 6m 12s"
+    ],
+    "gcode_bytes": 285856
+  }
+]

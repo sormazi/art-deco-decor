@@ -1,0 +1,461 @@
+{
+  "Clock_1_bumper": {
+    "triangles": 276,
+    "size_mm": [
+      18.0,
+      17.982,
+      5.0
+    ],
+    "z_range_mm": [
+      0.0,
+      5.0
+    ],
+    "radius_from_origin_mm": 9.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 1270.637
+  },
+  "Clock_1_cap": {
+    "triangles": 560,
+    "size_mm": [
+      15.4,
+      15.391,
+      9.2
+    ],
+    "z_range_mm": [
+      0.0,
+      9.2
+    ],
+    "radius_from_origin_mm": 7.7,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 1331.738
+  },
+  "Clock_1_face": {
+    "triangles": 20214,
+    "size_mm": [
+      304.8,
+      326.257,
+      5.4
+    ],
+    "z_range_mm": [
+      0.0,
+      5.4
+    ],
+    "radius_from_origin_mm": 173.858,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 326437.725
+  },
+  "Clock_1_hand_long": {
+    "triangles": 604,
+    "size_mm": [
+      116.0,
+      21.6,
+      2.2
+    ],
+    "z_range_mm": [
+      0.0,
+      2.2
+    ],
+    "radius_from_origin_mm": 109.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 1915.665
+  },
+  "Clock_1_hand_short": {
+    "triangles": 604,
+    "size_mm": [
+      92.0,
+      14.0,
+      2.2
+    ],
+    "z_range_mm": [
+      0.0,
+      2.2
+    ],
+    "radius_from_origin_mm": 85.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 996.368
+  },
+  "Clock_1_joiner": {
+    "triangles": 140,
+    "size_mm": [
+      50.0,
+      20.0,
+      2.4
+    ],
+    "z_range_mm": [
+      0.0,
+      2.4
+    ],
+    "radius_from_origin_mm": 26.077,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 2381.023
+  },
+  "Clock_1_segment0": {
+    "triangles": 7722,
+    "size_mm": [
+      215.381,
+      173.716,
+      5.4
+    ],
+    "z_range_mm": [
+      0.0,
+      5.4
+    ],
+    "radius_from_origin_mm": 173.858,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 82538.982
+  },
+  "Clock_1_segment1": {
+    "triangles": 5084,
+    "size_mm": [
+      152.259,
+      215.381,
+      5.4
+    ],
+    "z_range_mm": [
+      0.0,
+      5.4
+    ],
+    "radius_from_origin_mm": 152.4,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 81417.698
+  },
+  "Clock_1_segment2": {
+    "triangles": 3840,
+    "size_mm": [
+      215.381,
+      152.259,
+      5.4
+    ],
+    "z_range_mm": [
+      0.0,
+      5.4
+    ],
+    "radius_from_origin_mm": 152.4,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 81044.765
+  },
+  "Clock_1_segment3": {
+    "triangles": 3976,
+    "size_mm": [
+      152.259,
+      215.381,
+      5.4
+    ],
+    "z_range_mm": [
+      0.0,
+      5.4
+    ],
+    "radius_from_origin_mm": 152.4,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 80887.521
+  },
+  "Clock_1_shim": {
+    "triangles": 600,
+    "size_mm": [
+      10.0,
+      10.0,
+      0.6
+    ],
+    "z_range_mm": [
+      0.0,
+      0.6
+    ],
+    "radius_from_origin_mm": 5.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 36.68
+  },
+  "Clock_1_spacer": {
+    "triangles": 600,
+    "size_mm": [
+      12.0,
+      12.0,
+      1.2
+    ],
+    "z_range_mm": [
+      0.0,
+      1.2
+    ],
+    "radius_from_origin_mm": 6.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 114.786
+  },
+  "Clock_2_bumper": {
+    "triangles": 276,
+    "size_mm": [
+      18.0,
+      17.982,
+      5.0
+    ],
+    "z_range_mm": [
+      0.0,
+      5.0
+    ],
+    "radius_from_origin_mm": 9.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 1270.637
+  },
+  "Clock_2_cap": {
+    "triangles": 560,
+    "size_mm": [
+      15.4,
+      15.391,
+      9.2
+    ],
+    "z_range_mm": [
+      0.0,
+      9.2
+    ],
+    "radius_from_origin_mm": 7.7,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 1331.738
+  },
+  "Clock_2_center_medallion": {
+    "triangles": 4092,
+    "size_mm": [
+      62.0,
+      62.0,
+      3.6
+    ],
+    "z_range_mm": [
+      0.0,
+      3.6
+    ],
+    "radius_from_origin_mm": 31.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 7864.067
+  },
+  "Clock_2_face": {
+    "triangles": 42800,
+    "size_mm": [
+      304.8,
+      304.8,
+      16.6
+    ],
+    "z_range_mm": [
+      0.0,
+      16.6
+    ],
+    "radius_from_origin_mm": 152.4,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 719038.276
+  },
+  "Clock_2_hand_long": {
+    "triangles": 3364,
+    "size_mm": [
+      108.5,
+      21.4,
+      2.2
+    ],
+    "z_range_mm": [
+      0.0,
+      2.2
+    ],
+    "radius_from_origin_mm": 101.5,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 1350.023
+  },
+  "Clock_2_hand_short": {
+    "triangles": 1284,
+    "size_mm": [
+      89.0,
+      24.2,
+      2.2
+    ],
+    "z_range_mm": [
+      0.0,
+      2.2
+    ],
+    "radius_from_origin_mm": 82.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 1376.928
+  },
+  "Clock_2_hanger": {
+    "triangles": 864,
+    "size_mm": [
+      30.0,
+      36.0,
+      5.0
+    ],
+    "z_range_mm": [
+      0.0,
+      5.0
+    ],
+    "radius_from_origin_mm": 22.2,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 4494.657
+  },
+  "Clock_2_inset": {
+    "triangles": 28432,
+    "size_mm": [
+      193.0,
+      193.0,
+      3.6
+    ],
+    "z_range_mm": [
+      0.0,
+      3.6
+    ],
+    "radius_from_origin_mm": 96.5,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 73146.044
+  },
+  "Clock_2_joiner": {
+    "triangles": 140,
+    "size_mm": [
+      50.0,
+      20.0,
+      2.4
+    ],
+    "z_range_mm": [
+      0.0,
+      2.4
+    ],
+    "radius_from_origin_mm": 26.077,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 2381.023
+  },
+  "Clock_2_segment0": {
+    "triangles": 10148,
+    "size_mm": [
+      152.297,
+      152.297,
+      16.6
+    ],
+    "z_range_mm": [
+      0.0,
+      16.6
+    ],
+    "radius_from_origin_mm": 152.4,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 179622.837
+  },
+  "Clock_2_segment1": {
+    "triangles": 11812,
+    "size_mm": [
+      152.297,
+      152.297,
+      16.6
+    ],
+    "z_range_mm": [
+      0.0,
+      16.6
+    ],
+    "radius_from_origin_mm": 152.4,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 179435.639
+  },
+  "Clock_2_segment2": {
+    "triangles": 10168,
+    "size_mm": [
+      152.297,
+      152.297,
+      16.6
+    ],
+    "z_range_mm": [
+      0.0,
+      16.6
+    ],
+    "radius_from_origin_mm": 152.4,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 179464.22
+  },
+  "Clock_2_segment3": {
+    "triangles": 10416,
+    "size_mm": [
+      152.297,
+      152.297,
+      16.6
+    ],
+    "z_range_mm": [
+      0.0,
+      16.6
+    ],
+    "radius_from_origin_mm": 152.4,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 179622.779
+  },
+  "Clock_2_shim": {
+    "triangles": 600,
+    "size_mm": [
+      10.0,
+      10.0,
+      0.6
+    ],
+    "z_range_mm": [
+      0.0,
+      0.6
+    ],
+    "radius_from_origin_mm": 5.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 36.68
+  },
+  "Clock_2_spacer": {
+    "triangles": 600,
+    "size_mm": [
+      12.0,
+      12.0,
+      4.8
+    ],
+    "z_range_mm": [
+      0.0,
+      4.8
+    ],
+    "radius_from_origin_mm": 6.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 459.144
+  }
+}

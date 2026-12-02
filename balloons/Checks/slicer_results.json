@@ -1,0 +1,57 @@
+[
+  {
+    "file": "Balloon_Batch_220mm_2halves",
+    "bed_mm": 220,
+    "supports": false,
+    "ok": true,
+    "warnings": [],
+    "cm3": 22.91,
+    "grams": 28.41,
+    "time": "3h 56m 31s",
+    "seconds": 14191
+  },
+  {
+    "file": "Balloon_Batch_220mm_3halves",
+    "bed_mm": 220,
+    "supports": false,
+    "ok": true,
+    "warnings": [],
+    "cm3": 34.37,
+    "grams": 42.62,
+    "time": "5h 54m 42s",
+    "seconds": 21282
+  },
+  {
+    "file": "Balloon_Batch_256mm_4halves",
+    "bed_mm": 256,
+    "supports": false,
+    "ok": true,
+    "warnings": [],
+    "cm3": 45.83,
+    "grams": 56.83,
+    "time": "7h 52m 45s",
+    "seconds": 28365
+  },
+  {
+    "file": "Balloon_Relief_Half",
+    "bed_mm": 220,
+    "supports": false,
+    "ok": true,
+    "warnings": [],
+    "cm3": 11.46,
+    "grams": 14.21,
+    "time": "1h 58m 20s",
+    "seconds": 7100
+  },
+  {
+    "file": "Hollow_Half_Benchmark",
+    "bed_mm": 220,
+    "supports": true,
+    "ok": true,
+    "warnings": [],
+    "cm3": 31.11,
+    "grams": 38.57,
+    "time": "2h 53m 45s",
+    "seconds": 10425
+  }
+]

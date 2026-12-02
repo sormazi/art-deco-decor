@@ -1,0 +1,87 @@
+{
+  "Balloon_Batch_220mm_2halves": {
+    "triangles": 35356,
+    "size_mm": [
+      171.053,
+      126.8,
+      2.5
+    ],
+    "z_range_mm": [
+      0.0,
+      2.5
+    ],
+    "radius_from_origin_mm": 205.632,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 2,
+    "volume_mm3": 23358.566
+  },
+  "Balloon_Batch_220mm_3halves": {
+    "triangles": 53024,
+    "size_mm": [
+      171.053,
+      211.826,
+      2.5
+    ],
+    "z_range_mm": [
+      0.0,
+      2.5
+    ],
+    "radius_from_origin_mm": 258.144,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 3,
+    "volume_mm3": 35037.849
+  },
+  "Balloon_Batch_256mm_4halves": {
+    "triangles": 70700,
+    "size_mm": [
+      251.053,
+      228.826,
+      2.5
+    ],
+    "z_range_mm": [
+      0.0,
+      2.5
+    ],
+    "radius_from_origin_mm": 272.259,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 4,
+    "volume_mm3": 46717.131
+  },
+  "Balloon_Relief_Half": {
+    "triangles": 17696,
+    "size_mm": [
+      82.053,
+      126.8,
+      2.5
+    ],
+    "z_range_mm": [
+      0.0,
+      2.5
+    ],
+    "radius_from_origin_mm": 127.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 11679.283
+  },
+  "Hollow_Half_Benchmark": {
+    "triangles": 12972,
+    "size_mm": [
+      82.0,
+      126.8,
+      39.969
+    ],
+    "z_range_mm": [
+      0.0,
+      39.969
+    ],
+    "radius_from_origin_mm": 127.0,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "connected_shells": 1,
+    "volume_mm3": 16086.048
+  }
+}
